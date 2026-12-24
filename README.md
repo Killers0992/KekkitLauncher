@@ -10,7 +10,7 @@ An independent Windows launcher for the Kekkit modpack library, starting with **
 ![.NET](https://img.shields.io/badge/.NET-10-25382a?style=flat-square)
 ![Release](https://img.shields.io/badge/Release-0.1.0%20review-a8e05a?style=flat-square)
 
-[**Windows installer / Pobierz**](../../releases/) · [Screenshots](#launcher-preview) · [Privacy](PRIVACY.md) · [Release notes](RELEASE-NOTES.md)
+[**Windows installer / Pobierz**](../../releases/) · [Screenshots](#launcher-preview) · [Privacy](PRIVACY.md)
 
 <img src="images/catalog.png" alt="Kekkit Launcher modpack selection screen" width="100%">
 
