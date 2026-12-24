@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "extends": "builtin:default",
+  "windowIcon": "kekkit-window-icon.png",
+  "colorScheme": {
+    "screenBackground": "#101a14",
+    "text": "#d8f6c0",
+    "memoryLowColor": "#a8e05a",
+    "memoryHighColor": "#ffb36b"
+  },
+  "loadingScreen": {
+    "background": {
+      "type": "image",
+      "texture": {
+        "resource": "kekkit-backgrounds-strip.png",
+        "scaling": {
+          "type": "stretch",
+          "width": 1280,
+          "height": 720,
+          "linearScaling": true
+        }
+      },
+      "visible": true,
+      "maintainAspectRatio": false,
+      "left": 0.0,
+      "right": 0.0,
+      "top": 0.0,
+      "bottom": 0.0,
+      "centerHorizontally": false,
+      "centerVertically": false,
+      "font": "default"
+    },
+    "mojangLogo": {
+      "visible": false
+    },
+    "performance": {
+      "visible": false
+    },
+    "startupLog": {
+      "visible": true,
+      "maintainAspectRatio": true,
+      "left": 10.0,
+      "bottom": 10.0,
+      "centerHorizontally": false,
+      "centerVertically": false,
+      "font": "default"
+    },
+    "progressBars": {
+      "labelGap": 2,
+      "barGap": 5,
+      "visible": true,
+      "maintainAspectRatio": false,
+      "left": 240.0,
+      "right": 240.0,
+      "top": 238.0,
+      "centerHorizontally": false,
+      "centerVertically": false,
+      "font": "default"
+    },
+    "decoration": {
+      "kekkit_wordmark": {
+        "type": "image",
+        "visible": true,
+        "texture": {
+          "resource": "kekkit-loading-panel.png",
+          "animation": {
+            "frameCount": 32
+          },
+          "scaling": {
+            "type": "stretch",
+            "width": 16,
+            "height": 16,
+            "linearScaling": true
+          }
+        },
+        "right": 240.0,
+        "top": 208.0,
+        "maintainAspectRatio": true,
+        "centerHorizontally": false,
+        "centerVertically": false,
+        "font": "default"
+      },
+      "kekkit_status": {
+        "visible": false,
+        "centerHorizontally": false,
+        "text": "",
+        "type": "label",
+        "maintainAspectRatio": true,
+        "font": "default",
+        "centerVertically": false
+      },
+      "kekkit_indicator": {
+        "visible": false,
+        "centerHorizontally": false,
+        "text": "",
+        "type": "label",
+        "maintainAspectRatio": true,
+        "font": "default",
+        "centerVertically": false
+      },
+      "kekkit_attribution": {
+        "visible": false,
+        "centerHorizontally": false,
+        "text": "",
+        "type": "label",
+        "maintainAspectRatio": true,
+        "font": "default",
+        "centerVertically": false
+      },
+      "fox": {
+        "visible": false,
+        "centerHorizontally": false,
+        "text": "",
+        "type": "label",
+        "maintainAspectRatio": true,
+        "font": "default",
+        "centerVertically": false
+      },
+      "version": {
+        "type": "label",
+        "text": "",
+        "visible": false,
+        "maintainAspectRatio": true,
+        "centerHorizontally": false,
+        "centerVertically": false,
+        "font": "default"
+      }
+    }
+  },
+  "sprites": {
+    "progressBarBackground": {
+      "resource": "kekkit-progress-bg.png",
+      "scaling": {
+        "type": "nine_slice",
+        "width": 40,
+        "height": 8,
+        "left": 1,
+        "right": 1,
+        "top": 1,
+        "bottom": 1,
+        "stretchHorizontalFill": true,
+        "stretchVerticalFill": true,
+        "linearScaling": false
+      }
+    },
+    "progressBarForeground": {
+      "resource": "kekkit-progress-fg.png",
+      "scaling": {
+        "type": "nine_slice",
+        "width": 40,
+        "height": 8,
+        "left": 1,
+        "right": 1,
+        "top": 1,
+        "bottom": 1,
+        "stretchHorizontalFill": true,
+        "stretchVerticalFill": true,
+        "linearScaling": false
+      }
+    },
+    "progressBarIndeterminate": {
+      "resource": "kekkit-progress-fg.png",
+      "scaling": {
+        "type": "nine_slice",
+        "width": 40,
+        "height": 8,
+        "left": 1,
+        "right": 1,
+        "top": 1,
+        "bottom": 1,
+        "stretchHorizontalFill": true,
+        "stretchVerticalFill": true,
+        "linearScaling": false
+      }
+    },
+    "progressBarIndeterminateBounces": true
+  }
+}
