@@ -12,7 +12,7 @@ An independent Windows launcher for the Kekkit modpack library, starting with **
 
 [**Windows installer / Pobierz**](../../releases/) · [Screenshots](#launcher-preview) · [Privacy](PRIVACY.md) · [Release notes](RELEASE-NOTES.md)
 
-<img src="docs/screenshots/catalog.png" alt="Kekkit Launcher modpack selection screen" width="100%">
+<img src="images/catalog.png" alt="Kekkit Launcher modpack selection screen" width="100%">
 
 </div>
 
@@ -21,11 +21,11 @@ An independent Windows launcher for the Kekkit modpack library, starting with **
 
 ## Launcher preview
 
-<img src="docs/screenshots/home.png" alt="Kekkit Reborn selected modpack overview" width="100%">
+<img src="images/home.png" alt="Kekkit Reborn selected modpack overview" width="100%">
 
 | Modpack browser | Optional client additions |
 | :---: | :---: |
-| <img src="docs/screenshots/mods.png" alt="Modpack browser with mod descriptions and installation states"> | <img src="docs/screenshots/extras.png" alt="Optional minimaps and shader choices"> |
+| <img src="images/mods.png" alt="Modpack browser with mod descriptions and installation states"> | <img src="images/extras.png" alt="Optional minimaps and shader choices"> |
 | Browse the selected modpack and installation status. | Choose a minimap and shader, or disable them entirely. |
 
 Screenshots show the actual Polish-language review build, before account sign-in.
