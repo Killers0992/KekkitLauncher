@@ -8,7 +8,7 @@ An independent Windows launcher for the Kekkit modpack library, starting with **
 
 ![Windows x64](https://img.shields.io/badge/Windows-x64-25382a?style=flat-square)
 ![.NET](https://img.shields.io/badge/.NET-10-25382a?style=flat-square)
-![Release](https://img.shields.io/badge/Release-0.1.0%20review-a8e05a?style=flat-square)
+![Release](https://img.shields.io/badge/Release-1.0.0-a8e05a?style=flat-square)
 
 [**Windows installer / Pobierz**](../../releases/) · [Screenshots](#launcher-preview) · [Privacy](PRIVACY.md)
 
