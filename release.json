@@ -1,0 +1,693 @@
+{
+  "algorithm":"ES256",
+  "payload":{
+    "schemaVersion": 1,
+    "sequence": 9,
+    "channel": "review",
+    "publishedAt": "2026-12-24T16:26:00.8820963+00:00",
+    "launcher": {
+      "version": "0.1.0",
+      "installerUrl": "https://github.com/Killers0992/KekkitLauncher/releases/download/v0.1.0-review/KekkitSetup-0.1.0-review.exe",
+      "sha256": "0b8f5d536b9c8e102723e07ad8e8518b09caab02b8158c7e3effce4179519db9",
+      "sizeBytes": 55584778,
+      "releaseNotes": "Initial review build. Microsoft/Minecraft authorization pending."
+    },
+    "modpack": {
+      "schemaVersion": 1,
+      "name": "Kekkit Reborn - Review",
+      "revision": "0.1.0-review",
+      "description": "Wersja przeglądowa launchera i modpacka. Autoryzacja Minecraft oczekuje na zatwierdzenie.",
+      "basedOn": "Independent fan project inspired by the original Kekkit modpack by Avalkiz.",
+      "game": {
+        "minecraftVersion": "26.4.1",
+        "loader": "NeoForge",
+        "loaderVersion": "26.4.1.5-beta",
+        "javaMajor": 25
+      },
+      "defaults": {
+        "minimumRamMb": 2048,
+        "maximumRamMb": 8192,
+        "width": 1600,
+        "height": 900,
+        "fullscreen": false,
+        "extraJvmArguments": []
+      },
+      "features": [
+        {
+          "id": "map",
+          "name": "JourneyMap",
+          "description": "Pełna mapa i minimapa ze znacznikami.",
+          "defaultEnabled": true,
+          "category": "Minimapy",
+          "primaryFileId": "journeymap"
+        },
+        {
+          "id": "map-xaero",
+          "name": "Xaero's Minimap",
+          "description": "Lekka minimapa; zawiera wymaganą bibliotekę XaeroLib.",
+          "defaultEnabled": false,
+          "category": "Minimapy",
+          "primaryFileId": "xaeros-minimap"
+        },
+        {
+          "id": "shaders",
+          "name": "Complementary Reimagined",
+          "description": "Styl Minecraft z efektami oświetlenia.",
+          "defaultEnabled": false,
+          "category": "Shadery",
+          "primaryFileId": "complementary-reimagined"
+        },
+        {
+          "id": "shaders-unbound",
+          "name": "Complementary Unbound",
+          "description": "Realistyczna atmosfera i szczegółowe oświetlenie.",
+          "defaultEnabled": false,
+          "category": "Shadery",
+          "primaryFileId": "complementary-unbound"
+        },
+        {
+          "id": "shaders-bsl",
+          "name": "BSL Shaders",
+          "description": "Filmowe cienie i miękkie światło.",
+          "defaultEnabled": false,
+          "category": "Shadery",
+          "primaryFileId": "bsl-shaders"
+        },
+        {
+          "id": "hud",
+          "name": "Just Enough Items (JEI)",
+          "description": "Przeglądanie przedmiotów i receptur.",
+          "defaultEnabled": true,
+          "category": "Przepisy",
+          "primaryFileId": "jei"
+        },
+        {
+          "id": "block-info",
+          "name": "Jade",
+          "description": "Informacje o blokach i maszynach.",
+          "defaultEnabled": true,
+          "category": "Informacje o blokach",
+          "primaryFileId": "jade"
+        },
+        {
+          "id": "performance",
+          "name": "Sodium",
+          "description": "Optymalizacja renderowania. Wymagany również przez Iris.",
+          "defaultEnabled": true,
+          "category": "Optymalizacja",
+          "primaryFileId": "sodium"
+        }
+      ],
+      "files": [
+        {
+          "id": "buildcraft-community-edition",
+          "name": "BuildCraft Community Edition",
+          "version": "8.0.35+26.4.1+neoforge",
+          "category": "Mod podstawowy",
+          "source": "https://cdn.modrinth.com/data/z3Aj5eOl/versions/u7MsbWja/BuildCraft-Community-Edition-8.0.35%2B26.4.1%2Bneoforge.jar",
+          "destination": "mods/BuildCraft-Community-Edition-8.0.35+26.4.1+neoforge.jar",
+          "sha256": "FEF2F1B8365A64D47701FFCF645D4F64A0A58B9A0A96846887280AAD5D0A61A9",
+          "attributionUrl": "https://modrinth.com/mod/buildcraft-community-edition/version/u7MsbWja",
+          "releaseChannel": "release",
+          "features": [],
+          "preserveExisting": false,
+          "description": "Maszyny, rury transportowe i automatyzacja produkcji.",
+          "icon": null
+        },
+        {
+          "id": "journeymap",
+          "name": "JourneyMap",
+          "version": "26.4.1-6.0.12+neoforge",
+          "category": "Mod opcjonalny",
+          "source": "https://cdn.modrinth.com/data/lfHFW1mp/versions/8gCj0AcS/journeymap-neoforge-26.4.1-6.0.12.jar",
+          "destination": "mods/journeymap-neoforge-26.4.1-6.0.12.jar",
+          "sha256": "CEB014DE93415C6F2014D7E7AEF71D14213F6097B944523F625FE1A9AD22DB02",
+          "attributionUrl": "https://modrinth.com/mod/journeymap/version/8gCj0AcS",
+          "releaseChannel": "release",
+          "features": [
+            "map"
+          ],
+          "preserveExisting": false,
+          "description": "Mapa świata i minimapa z punktami orientacyjnymi.",
+          "icon": null
+        },
+        {
+          "id": "guideme",
+          "name": "GuideME",
+          "version": "26.4.3-alpha",
+          "category": "Mod podstawowy",
+          "source": "https://cdn.modrinth.com/data/Ck4E7v7R/versions/KrYHL3VX/guideme-26.4.3-alpha.jar",
+          "destination": "mods/guideme-26.4.3-alpha.jar",
+          "sha256": "3685AE433A4128D348D7BF7E145596B355B04F9CD4A22F6660614FB1B582D37A",
+          "attributionUrl": "https://modrinth.com/mod/guideme/version/KrYHL3VX",
+          "releaseChannel": "alpha",
+          "features": [],
+          "preserveExisting": false,
+          "description": "Biblioteka interaktywnych poradników w grze.",
+          "icon": null
+        },
+        {
+          "id": "ae2",
+          "name": "Applied Energistics 2",
+          "version": "26.4.1-alpha",
+          "category": "Mod podstawowy",
+          "source": "https://cdn.modrinth.com/data/XxWD5pD3/versions/4pgZQmq7/appliedenergistics2-26.4.1-alpha.jar",
+          "destination": "mods/appliedenergistics2-26.4.1-alpha.jar",
+          "sha256": "B403702EFB34FA6B1CBFD850708299D36C2AB5111C2E5CA9DFC1E290CCEA3770",
+          "attributionUrl": "https://modrinth.com/mod/ae2/version/4pgZQmq7",
+          "releaseChannel": "alpha",
+          "features": [],
+          "preserveExisting": false,
+          "description": "Cyfrowe magazyny, sieci ME i automatyczne wytwarzanie.",
+          "icon": null
+        },
+        {
+          "id": "jei",
+          "name": "Just Enough Items (JEI)",
+          "version": "32.5.0.18",
+          "category": "Mod opcjonalny",
+          "source": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/dxwMsmOi/jei-26.4.1-neoforge-32.5.0.18.jar",
+          "destination": "mods/jei-26.4.1-neoforge-32.5.0.18.jar",
+          "sha256": "AE5669105D44E05E694433035717CBC97B38C80B6C3D5A01B141FB9A8FEF06FC",
+          "attributionUrl": "https://modrinth.com/mod/jei/version/dxwMsmOi",
+          "releaseChannel": "beta",
+          "features": [
+            "hud"
+          ],
+          "preserveExisting": false,
+          "description": "Przeglądanie przedmiotów, receptur i zastosowań.",
+          "icon": null
+        },
+        {
+          "id": "sodium",
+          "name": "Sodium",
+          "version": "mc26.4-0.9.4-neoforge",
+          "category": "Mod opcjonalny",
+          "source": "https://cdn.modrinth.com/data/AANobbMI/versions/dlZOrj9H/sodium-neoforge-0.9.4%2Bmc26.4.jar",
+          "destination": "mods/sodium-neoforge-0.9.4+mc26.4.jar",
+          "sha256": "E2180F0E65035F4536B9037CB93FBDFC98F691CA1F5FB94C30096EE81B1A0846",
+          "attributionUrl": "https://modrinth.com/mod/sodium/version/dlZOrj9H",
+          "releaseChannel": "release",
+          "features": [
+            "performance",
+            "shaders",
+            "shaders-unbound",
+            "shaders-bsl"
+          ],
+          "preserveExisting": false,
+          "description": "Optymalizacja renderowania i płynności gry.",
+          "icon": null
+        },
+        {
+          "id": "jade",
+          "name": "Jade",
+          "version": "26.4.3+neoforge",
+          "category": "Mod opcjonalny",
+          "source": "https://cdn.modrinth.com/data/nvQzSEkH/versions/TGzBmrcQ/Jade-mc26.4-NeoForge-26.4.3.jar",
+          "destination": "mods/Jade-mc26.4-NeoForge-26.4.3.jar",
+          "sha256": "5E9B6D26D3A05DD2A912EC2F8E4E69BBE60E482F298BB049B9C6DFB9650925C4",
+          "attributionUrl": "https://modrinth.com/mod/jade/version/TGzBmrcQ",
+          "releaseChannel": "release",
+          "features": [
+            "block-info"
+          ],
+          "preserveExisting": false,
+          "description": "Informacje o blokach, maszynach i stworzeniach.",
+          "icon": null
+        },
+        {
+          "id": "complementary-reimagined",
+          "name": "Complementary Shaders - Reimagined",
+          "version": "r5.10.1",
+          "category": "Shadery",
+          "source": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+          "destination": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+          "sha256": "F40440916515CE17CE51F86A974B3FCBF40B29A776138AB2D31D3A2A6CC5A928",
+          "attributionUrl": "https://modrinth.com/shader/complementary-reimagined/version/fokAwHpM",
+          "releaseChannel": "release",
+          "features": [
+            "shaders"
+          ],
+          "preserveExisting": false,
+          "description": "Oświetlenie, cienie i efekty graficzne do Iris.",
+          "icon": null
+        },
+        {
+          "id": "mezzconfig",
+          "name": "MezzConfig",
+          "version": "0.7.6",
+          "category": "Mod opcjonalny",
+          "source": "https://cdn.modrinth.com/data/7tEfOcA7/versions/kfdIZlNI/mezz_config-26.4.1-neoforge-0.7.6-standalone.jar",
+          "destination": "mods/mezz_config-26.4.1-neoforge-0.7.6-standalone.jar",
+          "sha256": "28BF391066C7A8F7EE14DA007F3022D33F1F4425934C5A720C17B97DD6FBAEDF",
+          "attributionUrl": "https://modrinth.com/mod/mezzconfig/version/kfdIZlNI",
+          "releaseChannel": "beta",
+          "features": [
+            "hud"
+          ],
+          "preserveExisting": false,
+          "description": "Biblioteka konfiguracji wykorzystywana przez JEI.",
+          "icon": null
+        },
+        {
+          "id": "iris",
+          "name": "Iris Shaders",
+          "version": "1.12.5+26.4.1-neoforge",
+          "category": "Mod opcjonalny",
+          "source": "https://cdn.modrinth.com/data/YL57xq9U/versions/dTgx1HLS/iris-neoforge-1.12.5%2Bmc26.4.1.jar",
+          "destination": "mods/iris-neoforge-1.12.5+mc26.4.1.jar",
+          "sha256": "B504CD7EF5A4A71C510F09508BE706CD18E16151D2E7A66096046AD9A44BF89D",
+          "attributionUrl": "https://modrinth.com/mod/iris/version/dTgx1HLS",
+          "releaseChannel": "release",
+          "features": [
+            "shaders",
+            "shaders-unbound",
+            "shaders-bsl"
+          ],
+          "preserveExisting": false,
+          "description": "Obsługa shaderów i zaawansowanego oświetlenia.",
+          "icon": null
+        },
+        {
+          "id": "xaeros-minimap",
+          "name": "Xaero's Minimap",
+          "description": "Minimapa z punktami orientacyjnymi i oznaczeniami terenu.",
+          "version": "neoforge-26.4-26.6.6",
+          "category": "Mod opcjonalny",
+          "source": "https://cdn.modrinth.com/data/1bokaNcj/versions/FO6GtJ8x/xaerominimap-neoforge-26.4-26.6.6.jar",
+          "destination": "mods/xaerominimap-neoforge-26.4-26.6.6.jar",
+          "sha256": "ecbc9a9084bf0e2713ecdcc36785072d9451540a79c67181e50c92c11d5afed8",
+          "attributionUrl": "https://modrinth.com/mod/xaeros-minimap/version/FO6GtJ8x",
+          "releaseChannel": "release",
+          "features": [
+            "map-xaero"
+          ],
+          "preserveExisting": false,
+          "icon": null
+        },
+        {
+          "id": "complementary-unbound",
+          "name": "Complementary Shaders - Unbound",
+          "description": "Realistyczne shadery z rozbudowaną atmosferą i oświetleniem.",
+          "version": "r5.10.1",
+          "category": "Shadery",
+          "source": "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip",
+          "destination": "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
+          "sha256": "1e0f191d15966f70f5369217a61230b2d6b13975921503ff6dd1cd9f7d2759c4",
+          "attributionUrl": "https://modrinth.com/shader/complementary-unbound/version/6R8q1g3h",
+          "releaseChannel": "release",
+          "features": [
+            "shaders-unbound"
+          ],
+          "preserveExisting": false,
+          "icon": null
+        },
+        {
+          "id": "bsl-shaders",
+          "name": "BSL Shaders",
+          "description": "Miękkie światło, realistyczne cienie i filmowy wygląd.",
+          "version": "10.1.10",
+          "category": "Shadery",
+          "source": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/7va59jcf/BSL_v10.1.10.zip",
+          "destination": "shaderpacks/BSL_v10.1.10.zip",
+          "sha256": "4a4d282e0adbabc5d4eb6dfabc53c035ddbbf237e1f27fa784d840cb4a8923a9",
+          "attributionUrl": "https://modrinth.com/shader/bsl-shaders/version/7va59jcf",
+          "releaseChannel": "release",
+          "features": [
+            "shaders-bsl"
+          ],
+          "preserveExisting": false,
+          "icon": null
+        }
+      ],
+      "backgrounds": [],
+      "credits": [
+        "Kekkit Launcher is independent and unofficial. Not approved by or affiliated with Mojang or Microsoft.",
+        "Mods and shaders are downloaded directly from their pinned Modrinth releases; rights remain with their creators.",
+        "Silkscreen font: SIL Open Font License 1.1; see fonts/OFL.txt."
+      ],
+      "roadmap": [
+        {
+          "original": "Railcraft",
+          "replacement": "Railcraft Reborn",
+          "status": "Local development build omitted from review distribution; verify licensing and authorized distribution first."
+        },
+        {
+          "original": "Traincraft",
+          "replacement": "Traincraft Reforged Locomotion",
+          "status": "Omitted from review distribution pending authorized download workflow."
+        },
+        {
+          "original": "Logistics Pipes / Additional Pipes",
+          "replacement": "Applied Energistics 2 + BuildCraft Community Edition",
+          "status": "Pinned releases available in preview."
+        }
+      ],
+      "server": {
+        "address": "",
+        "backendOrigin": ""
+      },
+      "id": "kekkit-reborn"
+    },
+    "modpacks": [
+      {
+        "schemaVersion": 1,
+        "name": "Kekkit Reborn - Review",
+        "revision": "0.1.0-review",
+        "description": "Wersja przeglądowa launchera i modpacka. Autoryzacja Minecraft oczekuje na zatwierdzenie.",
+        "basedOn": "Independent fan project inspired by the original Kekkit modpack by Avalkiz.",
+        "game": {
+          "minecraftVersion": "26.4.1",
+          "loader": "NeoForge",
+          "loaderVersion": "26.4.1.5-beta",
+          "javaMajor": 25
+        },
+        "defaults": {
+          "minimumRamMb": 2048,
+          "maximumRamMb": 8192,
+          "width": 1600,
+          "height": 900,
+          "fullscreen": false,
+          "extraJvmArguments": []
+        },
+        "features": [
+          {
+            "id": "map",
+            "name": "JourneyMap",
+            "description": "Pełna mapa i minimapa ze znacznikami.",
+            "defaultEnabled": true,
+            "category": "Minimapy",
+            "primaryFileId": "journeymap"
+          },
+          {
+            "id": "map-xaero",
+            "name": "Xaero's Minimap",
+            "description": "Lekka minimapa; zawiera wymaganą bibliotekę XaeroLib.",
+            "defaultEnabled": false,
+            "category": "Minimapy",
+            "primaryFileId": "xaeros-minimap"
+          },
+          {
+            "id": "shaders",
+            "name": "Complementary Reimagined",
+            "description": "Styl Minecraft z efektami oświetlenia.",
+            "defaultEnabled": false,
+            "category": "Shadery",
+            "primaryFileId": "complementary-reimagined"
+          },
+          {
+            "id": "shaders-unbound",
+            "name": "Complementary Unbound",
+            "description": "Realistyczna atmosfera i szczegółowe oświetlenie.",
+            "defaultEnabled": false,
+            "category": "Shadery",
+            "primaryFileId": "complementary-unbound"
+          },
+          {
+            "id": "shaders-bsl",
+            "name": "BSL Shaders",
+            "description": "Filmowe cienie i miękkie światło.",
+            "defaultEnabled": false,
+            "category": "Shadery",
+            "primaryFileId": "bsl-shaders"
+          },
+          {
+            "id": "hud",
+            "name": "Just Enough Items (JEI)",
+            "description": "Przeglądanie przedmiotów i receptur.",
+            "defaultEnabled": true,
+            "category": "Przepisy",
+            "primaryFileId": "jei"
+          },
+          {
+            "id": "block-info",
+            "name": "Jade",
+            "description": "Informacje o blokach i maszynach.",
+            "defaultEnabled": true,
+            "category": "Informacje o blokach",
+            "primaryFileId": "jade"
+          },
+          {
+            "id": "performance",
+            "name": "Sodium",
+            "description": "Optymalizacja renderowania. Wymagany również przez Iris.",
+            "defaultEnabled": true,
+            "category": "Optymalizacja",
+            "primaryFileId": "sodium"
+          }
+        ],
+        "files": [
+          {
+            "id": "buildcraft-community-edition",
+            "name": "BuildCraft Community Edition",
+            "version": "8.0.35+26.4.1+neoforge",
+            "category": "Mod podstawowy",
+            "source": "https://cdn.modrinth.com/data/z3Aj5eOl/versions/u7MsbWja/BuildCraft-Community-Edition-8.0.35%2B26.4.1%2Bneoforge.jar",
+            "destination": "mods/BuildCraft-Community-Edition-8.0.35+26.4.1+neoforge.jar",
+            "sha256": "FEF2F1B8365A64D47701FFCF645D4F64A0A58B9A0A96846887280AAD5D0A61A9",
+            "attributionUrl": "https://modrinth.com/mod/buildcraft-community-edition/version/u7MsbWja",
+            "releaseChannel": "release",
+            "features": [],
+            "preserveExisting": false,
+            "description": "Maszyny, rury transportowe i automatyzacja produkcji.",
+            "icon": null
+          },
+          {
+            "id": "journeymap",
+            "name": "JourneyMap",
+            "version": "26.4.1-6.0.12+neoforge",
+            "category": "Mod opcjonalny",
+            "source": "https://cdn.modrinth.com/data/lfHFW1mp/versions/8gCj0AcS/journeymap-neoforge-26.4.1-6.0.12.jar",
+            "destination": "mods/journeymap-neoforge-26.4.1-6.0.12.jar",
+            "sha256": "CEB014DE93415C6F2014D7E7AEF71D14213F6097B944523F625FE1A9AD22DB02",
+            "attributionUrl": "https://modrinth.com/mod/journeymap/version/8gCj0AcS",
+            "releaseChannel": "release",
+            "features": [
+              "map"
+            ],
+            "preserveExisting": false,
+            "description": "Mapa świata i minimapa z punktami orientacyjnymi.",
+            "icon": null
+          },
+          {
+            "id": "guideme",
+            "name": "GuideME",
+            "version": "26.4.3-alpha",
+            "category": "Mod podstawowy",
+            "source": "https://cdn.modrinth.com/data/Ck4E7v7R/versions/KrYHL3VX/guideme-26.4.3-alpha.jar",
+            "destination": "mods/guideme-26.4.3-alpha.jar",
+            "sha256": "3685AE433A4128D348D7BF7E145596B355B04F9CD4A22F6660614FB1B582D37A",
+            "attributionUrl": "https://modrinth.com/mod/guideme/version/KrYHL3VX",
+            "releaseChannel": "alpha",
+            "features": [],
+            "preserveExisting": false,
+            "description": "Biblioteka interaktywnych poradników w grze.",
+            "icon": null
+          },
+          {
+            "id": "ae2",
+            "name": "Applied Energistics 2",
+            "version": "26.4.1-alpha",
+            "category": "Mod podstawowy",
+            "source": "https://cdn.modrinth.com/data/XxWD5pD3/versions/4pgZQmq7/appliedenergistics2-26.4.1-alpha.jar",
+            "destination": "mods/appliedenergistics2-26.4.1-alpha.jar",
+            "sha256": "B403702EFB34FA6B1CBFD850708299D36C2AB5111C2E5CA9DFC1E290CCEA3770",
+            "attributionUrl": "https://modrinth.com/mod/ae2/version/4pgZQmq7",
+            "releaseChannel": "alpha",
+            "features": [],
+            "preserveExisting": false,
+            "description": "Cyfrowe magazyny, sieci ME i automatyczne wytwarzanie.",
+            "icon": null
+          },
+          {
+            "id": "jei",
+            "name": "Just Enough Items (JEI)",
+            "version": "32.5.0.18",
+            "category": "Mod opcjonalny",
+            "source": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/dxwMsmOi/jei-26.4.1-neoforge-32.5.0.18.jar",
+            "destination": "mods/jei-26.4.1-neoforge-32.5.0.18.jar",
+            "sha256": "AE5669105D44E05E694433035717CBC97B38C80B6C3D5A01B141FB9A8FEF06FC",
+            "attributionUrl": "https://modrinth.com/mod/jei/version/dxwMsmOi",
+            "releaseChannel": "beta",
+            "features": [
+              "hud"
+            ],
+            "preserveExisting": false,
+            "description": "Przeglądanie przedmiotów, receptur i zastosowań.",
+            "icon": null
+          },
+          {
+            "id": "sodium",
+            "name": "Sodium",
+            "version": "mc26.4-0.9.4-neoforge",
+            "category": "Mod opcjonalny",
+            "source": "https://cdn.modrinth.com/data/AANobbMI/versions/dlZOrj9H/sodium-neoforge-0.9.4%2Bmc26.4.jar",
+            "destination": "mods/sodium-neoforge-0.9.4+mc26.4.jar",
+            "sha256": "E2180F0E65035F4536B9037CB93FBDFC98F691CA1F5FB94C30096EE81B1A0846",
+            "attributionUrl": "https://modrinth.com/mod/sodium/version/dlZOrj9H",
+            "releaseChannel": "release",
+            "features": [
+              "performance",
+              "shaders",
+              "shaders-unbound",
+              "shaders-bsl"
+            ],
+            "preserveExisting": false,
+            "description": "Optymalizacja renderowania i płynności gry.",
+            "icon": null
+          },
+          {
+            "id": "jade",
+            "name": "Jade",
+            "version": "26.4.3+neoforge",
+            "category": "Mod opcjonalny",
+            "source": "https://cdn.modrinth.com/data/nvQzSEkH/versions/TGzBmrcQ/Jade-mc26.4-NeoForge-26.4.3.jar",
+            "destination": "mods/Jade-mc26.4-NeoForge-26.4.3.jar",
+            "sha256": "5E9B6D26D3A05DD2A912EC2F8E4E69BBE60E482F298BB049B9C6DFB9650925C4",
+            "attributionUrl": "https://modrinth.com/mod/jade/version/TGzBmrcQ",
+            "releaseChannel": "release",
+            "features": [
+              "block-info"
+            ],
+            "preserveExisting": false,
+            "description": "Informacje o blokach, maszynach i stworzeniach.",
+            "icon": null
+          },
+          {
+            "id": "complementary-reimagined",
+            "name": "Complementary Shaders - Reimagined",
+            "version": "r5.10.1",
+            "category": "Shadery",
+            "source": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+            "destination": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+            "sha256": "F40440916515CE17CE51F86A974B3FCBF40B29A776138AB2D31D3A2A6CC5A928",
+            "attributionUrl": "https://modrinth.com/shader/complementary-reimagined/version/fokAwHpM",
+            "releaseChannel": "release",
+            "features": [
+              "shaders"
+            ],
+            "preserveExisting": false,
+            "description": "Oświetlenie, cienie i efekty graficzne do Iris.",
+            "icon": null
+          },
+          {
+            "id": "mezzconfig",
+            "name": "MezzConfig",
+            "version": "0.7.6",
+            "category": "Mod opcjonalny",
+            "source": "https://cdn.modrinth.com/data/7tEfOcA7/versions/kfdIZlNI/mezz_config-26.4.1-neoforge-0.7.6-standalone.jar",
+            "destination": "mods/mezz_config-26.4.1-neoforge-0.7.6-standalone.jar",
+            "sha256": "28BF391066C7A8F7EE14DA007F3022D33F1F4425934C5A720C17B97DD6FBAEDF",
+            "attributionUrl": "https://modrinth.com/mod/mezzconfig/version/kfdIZlNI",
+            "releaseChannel": "beta",
+            "features": [
+              "hud"
+            ],
+            "preserveExisting": false,
+            "description": "Biblioteka konfiguracji wykorzystywana przez JEI.",
+            "icon": null
+          },
+          {
+            "id": "iris",
+            "name": "Iris Shaders",
+            "version": "1.12.5+26.4.1-neoforge",
+            "category": "Mod opcjonalny",
+            "source": "https://cdn.modrinth.com/data/YL57xq9U/versions/dTgx1HLS/iris-neoforge-1.12.5%2Bmc26.4.1.jar",
+            "destination": "mods/iris-neoforge-1.12.5+mc26.4.1.jar",
+            "sha256": "B504CD7EF5A4A71C510F09508BE706CD18E16151D2E7A66096046AD9A44BF89D",
+            "attributionUrl": "https://modrinth.com/mod/iris/version/dTgx1HLS",
+            "releaseChannel": "release",
+            "features": [
+              "shaders",
+              "shaders-unbound",
+              "shaders-bsl"
+            ],
+            "preserveExisting": false,
+            "description": "Obsługa shaderów i zaawansowanego oświetlenia.",
+            "icon": null
+          },
+          {
+            "id": "xaeros-minimap",
+            "name": "Xaero's Minimap",
+            "description": "Minimapa z punktami orientacyjnymi i oznaczeniami terenu.",
+            "version": "neoforge-26.4-26.6.6",
+            "category": "Mod opcjonalny",
+            "source": "https://cdn.modrinth.com/data/1bokaNcj/versions/FO6GtJ8x/xaerominimap-neoforge-26.4-26.6.6.jar",
+            "destination": "mods/xaerominimap-neoforge-26.4-26.6.6.jar",
+            "sha256": "ecbc9a9084bf0e2713ecdcc36785072d9451540a79c67181e50c92c11d5afed8",
+            "attributionUrl": "https://modrinth.com/mod/xaeros-minimap/version/FO6GtJ8x",
+            "releaseChannel": "release",
+            "features": [
+              "map-xaero"
+            ],
+            "preserveExisting": false,
+            "icon": null
+          },
+          {
+            "id": "complementary-unbound",
+            "name": "Complementary Shaders - Unbound",
+            "description": "Realistyczne shadery z rozbudowaną atmosferą i oświetleniem.",
+            "version": "r5.10.1",
+            "category": "Shadery",
+            "source": "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip",
+            "destination": "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
+            "sha256": "1e0f191d15966f70f5369217a61230b2d6b13975921503ff6dd1cd9f7d2759c4",
+            "attributionUrl": "https://modrinth.com/shader/complementary-unbound/version/6R8q1g3h",
+            "releaseChannel": "release",
+            "features": [
+              "shaders-unbound"
+            ],
+            "preserveExisting": false,
+            "icon": null
+          },
+          {
+            "id": "bsl-shaders",
+            "name": "BSL Shaders",
+            "description": "Miękkie światło, realistyczne cienie i filmowy wygląd.",
+            "version": "10.1.10",
+            "category": "Shadery",
+            "source": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/7va59jcf/BSL_v10.1.10.zip",
+            "destination": "shaderpacks/BSL_v10.1.10.zip",
+            "sha256": "4a4d282e0adbabc5d4eb6dfabc53c035ddbbf237e1f27fa784d840cb4a8923a9",
+            "attributionUrl": "https://modrinth.com/shader/bsl-shaders/version/7va59jcf",
+            "releaseChannel": "release",
+            "features": [
+              "shaders-bsl"
+            ],
+            "preserveExisting": false,
+            "icon": null
+          }
+        ],
+        "backgrounds": [],
+        "credits": [
+          "Kekkit Launcher is independent and unofficial. Not approved by or affiliated with Mojang or Microsoft.",
+          "Mods and shaders are downloaded directly from their pinned Modrinth releases; rights remain with their creators.",
+          "Silkscreen font: SIL Open Font License 1.1; see fonts/OFL.txt."
+        ],
+        "roadmap": [
+          {
+            "original": "Railcraft",
+            "replacement": "Railcraft Reborn",
+            "status": "Local development build omitted from review distribution; verify licensing and authorized distribution first."
+          },
+          {
+            "original": "Traincraft",
+            "replacement": "Traincraft Reforged Locomotion",
+            "status": "Omitted from review distribution pending authorized download workflow."
+          },
+          {
+            "original": "Logistics Pipes / Additional Pipes",
+            "replacement": "Applied Energistics 2 + BuildCraft Community Edition",
+            "status": "Pinned releases available in preview."
+          }
+        ],
+        "server": {
+          "address": "",
+          "backendOrigin": ""
+        },
+        "id": "kekkit-reborn"
+      }
+    ]
+  },
+  "signature":"99o2kxUga8Mw5vA0VmTsHXZ6URXAnfuBz90+f4IWCjowqYDRETH0VkdkfOtpV15oYOaQ8ppxnA31c9HUuOnuOA=="
+}
