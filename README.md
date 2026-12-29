@@ -15,11 +15,7 @@ An independent Windows launcher for the Kekkit modpack library, starting with **
 <img src="images/catalog.png" alt="Kekkit Launcher modpack selection screen" width="100%">
 
 </div>
-
-> [!IMPORTANT]
-> **Review build:** A verified Minecraft: Java Edition account and a valid Minecraft Services session are required to install and launch. This preview uses real Microsoft sign-in.
-
-## Launcher preview
+## Launcher
 
 <img src="images/home.png" alt="Kekkit Reborn selected modpack overview" width="100%">
 
@@ -42,16 +38,6 @@ The installer is self-contained; a separate .NET runtime is not required. Window
 ## Instalacja (PL)
 
 Pobierz instalator z zakładki [Releases](../../releases/) po opublikowaniu wydania review. Wybierz folder instalacji i uruchom launcher. Zaloguj się swoim kontem Microsoft z licencją Minecraft: Java Edition. Po pomyślnej weryfikacji konta możesz zainstalować modpack.
-
-## About the review
-
-The review includes a small, deliberately limited set of mods referenced from their official Modrinth release URLs. It excludes local Railcraft and Traincraft builds, experimental Discord/server admission, and third-party background artwork. The production modpack will be assembled only after authorized distribution arrangements are established.
-
-## Updates and distribution
-
-The central [`release.json`](release.json) declares the release channel, launcher version, installer URL, SHA-256 digest, size and the available modpack catalog. An ECDSA signature covers the payload; the launcher validates it against its embedded public key. If GitHub is unavailable or validation fails, it keeps the last verified copy or uses its shipped manifest.
-
-The launcher is **closed source**. This repository provides public documentation, a signed release manifest and installer releases, not application source code. It does not host Minecraft game binaries, private mod builds, server credentials or personal account tokens. Minecraft game components are obtained from authorized download sources. Third-party mods and fonts remain the property of their respective owners; the Silkscreen font is distributed under its accompanying SIL Open Font License.
 
 ## Contact and information
 
